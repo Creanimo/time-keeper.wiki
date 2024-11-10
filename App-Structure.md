@@ -37,7 +37,7 @@ Motion Blocks must be placed directly below each other. The only way to space th
 * Drag and drop handle for changing the order
 * Segments: Integer 0 - 50
 * Motion Type: Ease Out, Ease In, Constant, Hold
-* Starting frame type: Key, Breakdown, Anticipation, Overshoot
+* Pose Type: Key, Breakdown, Anticipation, Overshoot
 * Steps: Ones, Twos, Threes, Fours
 * Favor: Start, End, Both
 * Notes: Text field
