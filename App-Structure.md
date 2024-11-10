@@ -23,21 +23,25 @@ A timeline can hold multiple layers. The layers contain multiple motions stacked
 * Icon
 * Delete layer
 * Add motion (below last motion of the layer)
-* Drag and drop handle
+* Drag and drop handle for changing the order
 
-## Motion
+## Motion Block
 
-A Motion block shows the length and spacing pattern of a motion depending on what options are set. The visual representation is similar to a traditional timing chart indicating the spacing through motion segments along a vertical line.
+A Motion Block shows the length and spacing pattern of a motion depending on what options are set. The visual representation is similar to a traditional timing chart indicating the spacing through Motion Segments along a vertical line.
 
-### Motion Options
+Motion Blocks must be placed directly below each other. The only way to space them out across the timeline is to put a Motion Block of the type "Hold" in between. This ensures that even held poses can have notes and are easy to convert e.g. to a moving hold by switching the motion type.
+
+### Motion Block Options
 
 * Delete motion
-* Drag and drop handle
+* Drag and drop handle for changing the order
 * Segments: Integer 0 - 50
 * Motion Type: Ease Out, Ease In, Constant, Hold
+* Starting frame type: Key, Breakdown, Anticipation, Overshoot
 * Steps: Ones, Twos, Threes, Fours
 * Favor: Start, End, Both
+* Notes: Text field
 
 ## Motion Segments
 
-Motion segments are placed automatically along a vertical line inside the Motion to indicate the spacing pattern resulting from the chosen motion type.
+Motion segments are placed automatically along a vertical line inside the Motion to indicate the spacing pattern of inbetweens resulting from the chosen motion type.
