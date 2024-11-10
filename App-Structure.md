@@ -6,7 +6,7 @@ This app allows users who are animators to plan a motion. Everything created in 
 
 Layers are shown horizontally next to each other.
 
-The app saves the timeline and all Layers and Motions it contains to the local storage of the browser and to a cloud server for logged in Patreon supporters.
+The app saves the timeline and all Layers and Motion Blocks it contains to the local storage of the browser and to a cloud server for logged in Patreon supporters.
 
 ### Timeline Options
 
@@ -15,7 +15,7 @@ The app saves the timeline and all Layers and Motions it contains to the local s
 
 ## Layer
 
-A timeline can hold multiple layers. The layers contain multiple motions stacked vertically.
+A timeline can hold multiple layers. The layers contain multiple Motion Blocks stacked vertically back to back.
 
 ### Layer Options
 
