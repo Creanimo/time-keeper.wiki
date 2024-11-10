@@ -1,3 +1,3 @@
 # Development Notes
 
-App Structure
+[[App Structure]]
